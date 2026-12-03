@@ -678,6 +678,45 @@ footer .legal{font-size:.85rem;opacity:.85}
 .vp-box{overflow:hidden}
 .vp-stage:not(.wide) .vp-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;transform:scale(var(--vz,1.16));transform-origin:center center;background:#000}
 </style>
+
+<style id="lmc-v2">
+/* Kick original */
+.ico-kick{fill:#53FC18!important}.soc a.kick:hover{background:#53FC18;border-color:#53FC18}.soc a.kick:hover .ico-kick{fill:#000!important}
+/* Equipo + perfil */
+.eq-layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:32px;align-items:start}.eq-layout .roster{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.eq-side{position:sticky;top:96px;background:var(--k3);border:1px solid var(--line);border-top:3px solid var(--red);padding:32px 28px;min-height:340px;box-shadow:var(--boxsh)}
+.eqs-in{display:flex;flex-direction:column;align-items:flex-start;animation:rise .45s both}.eqs-in h3{font-size:2.2rem;margin-bottom:4px}.eqs-in p{color:var(--mut);margin:6px 0 22px}
+.av.big{width:120px;height:120px}.mc{cursor:pointer}.mc.sel{border-color:var(--red)}.mc .go{color:var(--mut);font-size:.9rem}
+.mes-b{align-self:flex-start;margin:0 0 12px;padding:3px 12px;background:linear-gradient(90deg,#f5b700,#ffdd55);color:#000;font:800 .9rem 'Baloo 2',sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.pf{display:grid;grid-template-columns:340px minmax(0,1fr);gap:40px;align-items:start}
+.pf-card{position:sticky;top:96px;background:var(--k3);border:1px solid var(--line);border-top:3px solid var(--red);padding:32px 28px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:var(--boxsh)}
+.pf-card h2{font-size:2.3rem;margin-bottom:4px}.pf-card dl{width:100%;margin:8px 0 22px}.pf-card dt{font:700 .85rem 'Baloo 2',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--redt);margin-top:12px}.pf-card dd{color:var(--mut)}
+.pf-story{background:var(--k3);border:1px solid var(--line);padding:40px}.pf-story h2{font-size:2.4rem;margin-bottom:22px}.pf-story h2::after{content:"";display:block;width:72px;height:4px;background:var(--red);margin-top:14px}
+.pf-story p{color:rgba(var(--w-rgb),.85);font-size:1.08rem;margin-bottom:1.1em;max-width:62ch}.pf-story .note{font-size:.9rem;color:var(--mut);font-style:italic}
+.crumb{display:inline-block;margin-bottom:14px;color:var(--redt);font-weight:700}.crumb:hover{text-decoration:underline}
+.pf-nav{padding:0 0 72px}.pf-nav .wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:960px){.eq-layout,.pf{grid-template-columns:1fr}.eq-side{display:none}.pf-card{position:static}.pf-story{padding:26px}}
+/* Integrante del mes */
+.motm{padding:72px 0 24px}.motm-card{position:relative;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center;padding:44px 48px;background:linear-gradient(120deg,var(--k3),var(--k2));border:1px solid var(--redd);box-shadow:0 0 60px rgba(224,30,43,.18);clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%);overflow:hidden}
+.motm-card::before{content:"";position:absolute;inset:0;background:radial-gradient(500px circle at 12% 50%,rgba(245,183,0,.16),transparent 65%);pointer-events:none}
+.motm-av{position:relative}.motm-av .av{width:190px;height:190px;margin:0}.motm-crown{position:absolute;top:-14px;right:-2px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#f5b700;color:#000;font-size:1.2rem;box-shadow:0 4px 16px rgba(245,183,0,.5)}
+.motm-tx{position:relative}.motm-tx h2{font-size:clamp(2.6rem,6vw,4.4rem);margin:14px 0 10px}.motm-tx p{color:rgba(var(--w-rgb),.82);max-width:54ch;margin-bottom:24px;font-size:1.1rem}
+@media(max-width:760px){.motm-card{grid-template-columns:1fr;padding:30px 24px;gap:24px;text-align:left}.motm-av .av{width:140px;height:140px}}
+/* Mejoras visuales generales */
+.pil,.org,.stat{transition:transform .3s,border-color .3s,box-shadow .3s}.pil:hover{transform:translateY(-6px);box-shadow:var(--boxsh)}
+.mc{min-height:300px}.stats{backdrop-filter:blur(6px)}.hm{box-shadow:0 10px 40px rgba(0,0,0,.25)}
+footer{border-top:1px solid var(--line);background:linear-gradient(180deg,transparent,rgba(224,30,43,.06))}
+@media(max-width:700px){section{padding:64px 0}.wrap{padding:0 18px}}
+/* Navidad */
+html:not(.xm-off) .ticker{background:repeating-linear-gradient(90deg,#c4202d 0 60px,#1f8a4c 60px 120px);color:#fff;border-color:#fff3}
+html:not(.xm-off) .brand{position:relative}
+html:not(.xm-off) .brand::after{content:"";position:absolute;left:-6px;top:-10px;width:34px;height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 36'%3E%3Cpath d='M4 30C6 12 18 3 32 6c-6 4-8 12-6 24z' fill='%23d62828'/%3E%3Crect x='2' y='26' width='30' height='8' rx='4' fill='%23fff'/%3E%3Ccircle cx='33' cy='7' r='5' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(-14deg);pointer-events:none;z-index:2}
+html:not(.xm-off) .hero{background-image:radial-gradient(ellipse at 20% 0,rgba(31,138,76,.16),transparent 55%),radial-gradient(ellipse at 80% 40%,var(--glowA),transparent 60%)}
+html:not(.xm-off) .motm-card{border-color:#1f8a4c;box-shadow:0 0 60px rgba(31,138,76,.22)}
+#xm-tree{opacity:1!important;filter:drop-shadow(0 0 14px rgba(255,214,90,.45))!important;width:132px!important;right:76px!important}
+@media(max-width:600px){#xm-tree{width:74px!important;right:64px!important}}
+header #xm-toggle{position:static;left:auto;bottom:auto;z-index:auto;box-shadow:none;width:40px;height:40px;flex:none}
+</style>
 <style id="lmc-kick-icon">.ico-kick{display:block;width:1.05em;height:1.05em;fill:currentColor}</style>
 </head>
 <body id="top">
@@ -708,7 +747,7 @@ if(!seen)i.addEventListener('click',function(){try{sessionStorage.setItem('lmc-i
 <a href="https://www.tiktok.com/@teamlmc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
 <a href="https://www.instagram.com/team_lmc_oficial" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
 <a href="https://www.twitch.tv/team_lmc_oficial" target="_blank" rel="noopener" aria-label="Twitch de Team LMC"><i class="fab fa-twitch"></i></a>
-<a href="https://kick.com/team-lmc-oficial" target="_blank" rel="noopener" aria-label="Kick de Team LMC"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 2h5v6h2V5h3V2h5v6h-3v3h-3v2h3v3h3v6h-5v-3h-3v-3h-2v6H3z"/></svg></a>
+<a href="https://kick.com/team-lmc-oficial" target="_blank" rel="noopener" class="kick" aria-label="Kick de Team LMC"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg></a>
 <a href="https://x.com/team__lmc" target="_blank" rel="noopener" aria-label="X de Team LMC"><i class="fab fa-x-twitter"></i></a>
 <a href="https://x.com/lmcstudi0s" target="_blank" rel="noopener" aria-label="X de LMC Studios"><i class="fab fa-x-twitter"></i></a>
 </div>
@@ -734,6 +773,7 @@ if(!seen)i.addEventListener('click',function(){try{sessionStorage.setItem('lmc-i
 <aside class="org rv" style="--d:.15s"><h3>Dirección</h3><ul>
 <li><strong>Zansumi</strong><span>Founder</span></li><li><strong>IwanMC</strong><span>Co Owner</span></li><li><strong>zFrixz</strong><span>Co Owner</span></li><li><strong>TheAndreusPR</strong><span>Admin</span></li></ul></aside>
 </div></section>
+<section class="motm"><div class="wrap"><div class="motm-card rv"><div class="motm-av"><span class="av"><img src="assets/avatars/tronx.png" alt="Tronx346"></span><span class="motm-crown" aria-hidden="true"><i class="fa-solid fa-crown"></i></span></div><div class="motm-tx"><span class="badge"><i></i>Integrante del mes · Diciembre 2026</span><h2>Tronx346</h2><p>Cada mes ponemos el foco en un integrante del team. Este diciembre, el reconocimiento es para Tronx346, creador de contenido y miembro oficial de Team LMC.</p><div class="cta"><a class="btn" href="/equipo/tronx346/">Conocer su historia</a><a class="btn ghost" href="https://www.twitch.tv/tronx_346" target="_blank" rel="noopener"><i class="fab fa-twitch"></i>Twitch</a></div></div></div></div></section>
 <section class="alt"><div class="wrap">
 <div class="sh rv"><h2>Qué hacemos</h2></div>
 <div class="grid pillars">
@@ -747,36 +787,37 @@ if(!seen)i.addEventListener('click',function(){try{sessionStorage.setItem('lmc-i
 </div></section>
 </div>
 <div class="tab" id="t-equipo">
-<section class="ph"><div class="wrap rv"><h1>Integrantes oficiales</h1><p>Las personas que forman Team LMC y construyen contenido y comunidad cada día.</p></div></section><section><div class="wrap"><div class="grid roster"><a class="mc rv" href="https://www.youtube.com/@Zansumii" target="_blank" rel="noopener">
+<section class="ph"><div class="wrap rv"><h1>Integrantes oficiales</h1><p>Las personas que forman Team LMC y construyen contenido y comunidad cada día.</p></div></section><section><div class="wrap eq-layout"><div class="grid roster"><a class="mc rv" href="/equipo/zansumi/" data-k="zansumi">
 <span class="av"><img src="assets/avatars/zansumi.png" alt="Zansumi"></span><h3>Zansumi</h3><span class="tag hi">Founder</span>
 <p>Fundador principal de TEAM LMC y creador de contenido.</p>
 <span class="go"><i class="fab fa-youtube"></i>YouTube</span></a>
-<a class="mc rv" style="--d:0.05s" href="https://www.twitch.tv/iwanmc" target="_blank" rel="noopener">
+<a class="mc rv" style="--d:0.05s" href="/equipo/iwanmc/" data-k="iwanmc">
 <span class="av"><img src="assets/avatars/iwan.png" alt="IwanMC"></span><h3>IwanMC</h3><span class="tag hi">Co Owner</span>
 <p>Co owner y streamer oficial de TEAM LMC.</p>
 <span class="go"><i class="fab fa-twitch"></i>Twitch</span></a>
-<a class="mc rv" style="--d:0.1s" href="https://www.youtube.com/@zFRIXZ" target="_blank" rel="noopener">
+<a class="mc rv" style="--d:0.1s" href="/equipo/zfrixz/" data-k="zfrixz">
 <span class="av"><img src="assets/avatars/zfrixz.png" alt="zFrixz"></span><h3>zFrixz</h3><span class="tag hi">Co Owner</span>
 <p>Co owner y creador de contenido de TEAM LMC.</p>
 <span class="go"><i class="fab fa-youtube"></i>YouTube</span></a>
-<a class="mc rv" href="https://kick.com/theandreuspr" target="_blank" rel="noopener">
+<a class="mc rv" href="/equipo/theandreuspr/" data-k="theandreuspr">
 <span class="av"><img src="assets/avatars/andreus.png" alt="TheAndreusPR"></span><h3>TheAndreusPR</h3><span class="tag hi">Admin</span>
 <p>Admin de TEAM LMC y creador de contenido.</p>
-<span class="go"><i class="fa-solid fa-play"></i>Kick</span></a>
-<a class="mc rv" style="--d:0.05s" href="https://kick.com/Spritii" target="_blank" rel="noopener">
+<span class="go"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg>Kick</span></a>
+<a class="mc rv" style="--d:0.05s" href="/equipo/spritii/" data-k="spritii">
 <span class="av"><img src="assets/avatars/spritii.png" alt="Spritii"></span><h3>Spritii</h3><span class="tag">Creador de contenido</span>
 <p>Streamer y creador de contenido dentro de TEAM LMC.</p>
-<span class="go"><i class="fa-solid fa-play"></i>Kick</span></a>
-<a class="mc rv" style="--d:0.1s" href="https://www.youtube.com/@OshaX64" target="_blank" rel="noopener">
+<span class="go"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg>Kick</span></a>
+<a class="mc rv" style="--d:0.1s" href="/equipo/oshawott0m/" data-k="oshawott0m">
 <span class="av"><img src="assets/avatars/osha.png" alt="Oshawott0M"></span><h3>Oshawott0M</h3><span class="tag">Jugador casual</span>
 <p>Jugador casual y miembro oficial de TEAM LMC.</p>
 <span class="go"><i class="fab fa-youtube"></i>YouTube</span></a>
-<a class="mc rv" style="--d:0.05s" href="https://www.twitch.tv/tronx_346" target="_blank" rel="noopener">
-<span class="av"><img src="assets/avatars/tronx.png" alt="Tronx346"></span><h3>Tronx346</h3><span class="tag">Creador de contenido</span>
+<a class="mc rv" style="--d:0.05s" href="/equipo/tronx346/" data-k="tronx346">
+<span class="av"><img src="assets/avatars/tronx.png" alt="Tronx346"></span><h3>Tronx346</h3><span class="mes-b">★ Integrante del mes</span><span class="tag">Creador de contenido</span>
 <p>Creador de contenido y miembro oficial de TEAM LMC.</p>
 <span class="go"><i class="fab fa-twitch"></i>Twitch</span></a>
-</div></div></section>
+</div><aside class="eq-side" id="eqSide" aria-live="polite" aria-label="Resumen del integrante"></aside></div></section>
 </div>
+<div class="tab" id="t-miembro"></div>
 <div class="tab" id="t-contenido">
 <section class="ph"><div class="wrap rv"><h1>Contenido y videos</h1><p>Videos públicos de Team LMC y sus creadores.</p></div></section><section><div class="wrap"><div class="grid videos" id="vgrid"></div><h2 id="shortsH" style="margin:56px 0 24px;font-size:2rem;font-weight:800"><i class="fab fa-youtube" style="color:var(--red);margin-right:10px"></i>Shorts</h2><div class="grid shorts" id="sgrid"></div><p id="vempty" class="note" hidden>No hay videos públicos disponibles por ahora. Mientras tanto, síguenos en <a href="https://youtube.com/@TeamLMC-Oficial" target="_blank" rel="noopener" style="text-decoration:underline">YouTube</a>.</p></div></section>
 </div>
@@ -959,7 +1000,7 @@ La falta de firma podrá impedir la confirmación o continuidad de su condición
 <a href="https://www.tiktok.com/@teamlmc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
 <a href="https://www.instagram.com/team_lmc_oficial" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
 <a href="https://www.twitch.tv/team_lmc_oficial" target="_blank" rel="noopener" aria-label="Twitch de Team LMC"><i class="fab fa-twitch"></i></a>
-<a href="https://kick.com/team-lmc-oficial" target="_blank" rel="noopener" aria-label="Kick de Team LMC"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 2h5v6h2V5h3V2h5v6h-3v3h-3v2h3v3h3v6h-5v-3h-3v-3h-2v6H3z"/></svg></a>
+<a href="https://kick.com/team-lmc-oficial" target="_blank" rel="noopener" class="kick" aria-label="Kick de Team LMC"><svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg></a>
 <a href="https://x.com/team__lmc" target="_blank" rel="noopener" aria-label="X de Team LMC"><i class="fab fa-x-twitter"></i></a>
 </div>
 <div class="fspon"><h4>Patrocinadores</h4><ul>
@@ -1141,16 +1182,25 @@ $('#tagok').onclick=()=>{window.__tagOk=true;dg.close();$('#sign').click()};
 dg.addEventListener('click',e=>{if(e.target===dg)dg.close()})})();
 
 /* Pestanas */
+const MB={"zansumi": {"n": "Zansumi", "r": "Founder", "hi": 1, "img": "assets/avatars/zansumi.png", "p": "YouTube", "ic": "fab fa-youtube", "u": "https://www.youtube.com/@Zansumii", "s": "Fundador de Team LMC y creador de contenido. Lidera el team desde su creación en 2024.", "h": ["Zansumi es el fundador principal de Team LMC. Creó el team en septiembre de 2024 junto a zFrixz y Uliman276, con la idea de reunir a creadores de contenido en una comunidad donde crecer juntos.", "Es creador de contenido desde 2020, con YouTube como punto de partida, y hoy también transmite en directo. Su contenido gira en torno a Minecraft y a otros juegos como VALORANT, Fortnite y Roblox.", "Además del team, fundó LMC Studios, el estudio de eventos y servidores de Minecraft que patrocina a Team LMC."]}, "iwanmc": {"n": "IwanMC", "r": "Co Owner", "hi": 1, "img": "assets/avatars/iwan.png", "p": "Twitch", "ic": "fab fa-twitch", "u": "https://www.twitch.tv/iwanmc", "s": "Co Owner y streamer oficial de Team LMC. Transmite en directo en Twitch.", "h": ["IwanMC es Co Owner de Team LMC y forma parte de la dirección del team junto a Zansumi y zFrixz.", "Es el streamer oficial del team: su canal de Twitch es el lugar para verlo en directo y acompañar a la comunidad."]}, "zfrixz": {"n": "zFrixz", "r": "Co Owner", "hi": 1, "img": "assets/avatars/zfrixz.png", "p": "YouTube", "ic": "fab fa-youtube", "u": "https://www.youtube.com/@zFRIXZ", "s": "Cofundador y Co Owner de Team LMC. Creador de contenido y desarrollador.", "h": ["zFrixz es cofundador de Team LMC desde septiembre de 2024 y hoy es Co Owner del team.", "Crea contenido en YouTube y colabora en la parte técnica de los proyectos de LMC Studios, incluida la web del estudio y la configuración de plugins."]}, "theandreuspr": {"n": "TheAndreusPR", "r": "Admin", "hi": 1, "img": "assets/avatars/andreus.png", "p": "Kick", "ic": "kick", "u": "https://kick.com/theandreuspr", "s": "Admin de Team LMC y creador de contenido en Kick.", "h": ["TheAndreusPR forma parte de la dirección de Team LMC como Admin.", "Crea contenido y transmite en directo desde su canal de Kick."]}, "spritii": {"n": "Spritii", "r": "Creador de contenido", "hi": 0, "img": "assets/avatars/spritii.png", "p": "Kick", "ic": "kick", "u": "https://kick.com/Spritii", "s": "Streamer y creador de contenido dentro de Team LMC.", "h": ["Spritii es integrante oficial de Team LMC.", "Es streamer y creador de contenido: transmite en directo desde su canal de Kick."]}, "oshawott0m": {"n": "Oshawott0M", "r": "Jugador casual", "hi": 0, "img": "assets/avatars/osha.png", "p": "YouTube", "ic": "fab fa-youtube", "u": "https://www.youtube.com/@OshaX64", "s": "Jugador casual y miembro oficial de Team LMC.", "h": ["Oshawott0M es integrante oficial de Team LMC.", "Juega de forma casual y comparte sus partidas y videos en su canal de YouTube."]}, "tronx346": {"n": "Tronx346", "r": "Creador de contenido", "hi": 0, "mes": 1, "img": "assets/avatars/tronx.png", "p": "Twitch", "ic": "fab fa-twitch", "u": "https://www.twitch.tv/tronx_346", "s": "Creador de contenido, miembro oficial e integrante del mes de diciembre de 2026.", "h": ["Tronx346 es integrante oficial de Team LMC y creador de contenido.", "Transmite en directo desde su canal de Twitch y en diciembre de 2026 es el integrante del mes del team."]}};let MS="",curMS="";
+
+function mIcon(m){return m.ic==='kick'?'<svg class="ico-kick" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg>':'<i class="'+m.ic+'"></i>'}
+function renderMember(){const k=MS,m=MB[k],o=Object.keys(MB),i=o.indexOf(k),pv=MB[o[(i+o.length-1)%o.length]],nx=MB[o[(i+1)%o.length]],pk=o[(i+o.length-1)%o.length],nk=o[(i+1)%o.length];
+$('#t-miembro').innerHTML='<section class="ph"><div class="wrap rv"><a class="crumb" href="/equipo/"><i class="fa-solid fa-arrow-left"></i> Equipo</a><h1>'+m.n+'</h1><p>'+m.r+(m.mes?' · Integrante del mes':'')+'</p></div></section>'
++'<section><div class="wrap pf"><aside class="pf-card rv"><span class="av big"><img src="'+m.img+'" alt="'+m.n+'"></span><h2>'+m.n+'</h2><span class="tag'+(m.hi?' hi':'')+'">'+m.r+'</span>'+(m.mes?'<span class="mes-b">★ Integrante del mes</span>':'')
++'<dl><dt>Canal principal</dt><dd>'+m.p+'</dd><dt>Equipo</dt><dd>Team LMC ™</dd></dl><a class="btn" href="'+m.u+'" target="_blank" rel="noopener">'+mIcon(m)+' Ver canal</a></aside>'
++'<article class="pf-story rv" style="--d:.12s"><h2>Su historia</h2>'+m.h.map(p=>'<p>'+p+'</p>').join('')+'<p class="note">Esta historia se irá ampliando con más datos de su canal.</p></article></div></section>'
++'<section class="pf-nav"><div class="wrap"><a class="next" href="/equipo/'+pk+'/"><small>Anterior</small><b>'+pv.n+'</b><i class="fa-solid fa-arrow-left"></i></a><a class="next" href="/equipo/'+nk+'/"><small>Siguiente</small><b>'+nx.n+'</b><i class="fa-solid fa-arrow-right"></i></a></div></section>'}
 const TT={inicio:'Team LMC \u2122 | Semi esports, contenido y comunidad',equipo:'Equipo',contenido:'Contenido',patrocinadores:'Patrocinadores',unirse:'C\u00F3mo unirte',lineamientos:'Acuerdos y lineamientos',firma:'Firma digital','aviso-legal':'Aviso legal',privacidad:'Aviso de privacidad',cookies:'Pol\u00EDtica de cookies'};
 const LB={inicio:'Inicio',equipo:'Equipo',contenido:'Contenido',patrocinadores:'Patrocinadores',unirse:'C\u00F3mo unirte',lineamientos:'Lineamientos',firma:'Firma digital','aviso-legal':'Aviso legal',privacidad:'Privacidad',cookies:'Cookies'};
 const SITE="https://team-lmc-oficial.github.io";
 /*DD-START*/const DD={"inicio": {"t": "Team LMC ™ | Semi esports, contenido y comunidad", "d": "Equipo de semi esports enfocado en la creación de contenido y comunidad. Creada por creadores de contenido, para creadores de contenido.", "n": "SEMI ESPORTS"}, "equipo": {"t": "Equipo | Team LMC ™", "d": "Conoce a los integrantes oficiales de Team LMC: las personas que construyen contenido y comunidad cada día.", "n": "EQUIPO"}, "contenido": {"t": "Contenido y videos | Team LMC ™", "d": "Videos públicos de Team LMC y sus creadores. Mira lo último del equipo.", "n": "CONTENIDO"}, "patrocinadores": {"t": "Patrocinadores | Team LMC ™", "d": "Marcas y socios oficiales que respaldan a Team LMC: LMC Studios, Risinx Tweaks y G2A.", "n": "PATROCINADORES"}, "unirse": {"t": "Cómo unirte | Team LMC ™", "d": "Entrar a Team LMC no depende de qué tan bueno seas jugando, sino de ser activo y crear contenido con nosotros. Descubre cómo unirte.", "n": "CÓMO UNIRTE"}, "lineamientos": {"t": "Acuerdos y lineamientos | Team LMC ™", "d": "Acuerdo de participación para Integrantes Oficiales de Team LMC ™: lineamientos de organización y participación oficial.", "n": "LINEAMIENTOS"}, "firma": {"t": "Firma digital | Team LMC ™", "d": "Firma el acuerdo de Integrante Oficial y envíalo al Founder de Team LMC. Es obligatorio para formar parte del equipo.", "n": "FIRMA DIGITAL"}, "aviso-legal": {"t": "Aviso legal | Team LMC ™", "d": "Aviso legal del sitio oficial de Team LMC ™.", "n": "AVISO LEGAL"}, "privacidad": {"t": "Aviso de privacidad | Team LMC ™", "d": "Aviso de privacidad del sitio oficial de Team LMC ™.", "n": "PRIVACIDAD"}, "cookies": {"t": "Política de cookies | Team LMC ™", "d": "Política de cookies de Team LMC ™: el sitio solo usa almacenamiento local para recordar tus preferencias.", "n": "COOKIES"}};/*DD-END*/
-const PATH=n=>n==='inicio'?'/':'/'+n+'/';
+const PATH=n=>n==='inicio'?'/':n==='miembro'?'/equipo/'+MS+'/':'/'+n+'/';
 function meta(n){const u=SITE+PATH(n),d=DD[n],q=(k,v,a)=>{const m=document.querySelector(k);if(m)m.setAttribute(a||'content',v)};
 q('meta[name=description]',d.d);q('link[rel=canonical]',u,'href');
 q('meta[property="og:url"]',u);q('meta[property="og:title"]',d.t);q('meta[property="og:description"]',d.d);
 q('meta[name="twitter:title"]',d.t);q('meta[name="twitter:description"]',d.d)}
-function want(){const p=decodeURIComponent(location.pathname).toLowerCase().replace(/index\.html$/,'').replace(/^\/+|\/+$/g,'');
+function want(){const p=decodeURIComponent(location.pathname).toLowerCase().replace(/index\.html$/,'').replace(/^\/+|\/+$/g,'');const mm=/^equipo\/([\w-]+)$/.exec(p);if(mm&&MB[mm[1]]){MS=mm[1];const m=MB[MS];LB.miembro=m.n;DD.miembro={t:m.n+' | Team LMC \u2122',d:m.s,n:'EQUIPO'};return 'miembro'}
 if(p in TT)return p;const h=location.hash.slice(1);if(!p&&h in TT)return h;return 'inicio'}
 const CH=[['inicio','equipo','contenido','patrocinadores','unirse','lineamientos','firma','inicio'],['aviso-legal','privacidad','cookies','inicio']];
 CH.forEach(c=>c.slice(0,-1).forEach((n,k)=>{if(n==='inicio'&&c!==CH[0])return;const nx=c[k+1],back=nx==='inicio';
@@ -1159,16 +1209,16 @@ const bg=$('.burger');
 bg.onclick=()=>{const o=hd.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
 addEventListener('keydown',e=>{if(e.key==='Escape')hd.classList.remove('open')});
 let cur;
-function swap(n){cur=n;
+function swap(n){cur=n;curMS=MS;if(n==='miembro')renderMember();
 $$('.tab').forEach(t=>t.classList.toggle('on',t.id==='t-'+n));
-$$('nav .lk').forEach(a=>a.classList.toggle('on',a.getAttribute('href')===PATH(n)));
+$$('nav .lk').forEach(a=>a.classList.toggle('on',a.getAttribute('href')===(n==='miembro'?'/equipo/':PATH(n))));
 document.title=DD[n].t;meta(n);
 scrollTo({top:0,behavior:'instant'});
 $$('#t-'+n+' .rv').forEach(el=>{el.classList.remove('in');io.observe(el)});
 hd.classList.remove('open');bg.setAttribute('aria-expanded','false');
 dispatchEvent(new CustomEvent('tabshow',{detail:n}))}
 const tx=$('#tx'),txl=$('#txl');let txb=false;
-function route(){let n=want();if(n===cur)return;
+function route(){let n=want();if(n===cur&&(n!=='miembro'||MS===curMS))return;
 const o=$('.tab.on');if(!o||RM){swap(n);return}
 if(txb)return;txb=true;txl.textContent=LB[n];tx.classList.remove('off');tx.classList.add('on');
 setTimeout(()=>swap(n),480);
@@ -1180,9 +1230,14 @@ addEventListener('popstate',route);
 function nav(n){const u=PATH(n);if(location.pathname!==u)history.pushState(null,'',u);route()}
 document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
 const a=e.target.closest('a[href]');if(!a||a.target)return;const h=a.getAttribute('href'),m=h==='/'?'inicio':(/^\/([\w-]+)\/?$/.exec(h)||[])[1];
-if(!m||!(m in TT))return;e.preventDefault();nav(m)});
+const mq=/^\/equipo\/([\w-]+)\/?$/.exec(h);if(mq&&MB[mq[1]]){e.preventDefault();if(location.pathname!=='/equipo/'+mq[1]+'/')history.pushState(null,'','/equipo/'+mq[1]+'/');route();return}if(!m||!(m in TT))return;e.preventDefault();nav(m)});
 route();
 
+
+/* Equipo: resumen al pasar el cursor (derecha) */
+(function(){const side=$('#eqSide'),cards=$$('#t-equipo .mc');if(!side)return;
+function show(k){const m=MB[k];if(!m)return;side.innerHTML='<div class="eqs-in"><span class="av big"><img src="'+m.img+'" alt=""></span><h3>'+m.n+'</h3><span class="tag'+(m.hi?' hi':'')+'">'+m.r+'</span>'+(m.mes?'<span class="mes-b">★ Integrante del mes</span>':'')+'<p>'+m.s+'</p><a class="btn sm" href="/equipo/'+k+'/">Ver su historia <i class="fa-solid fa-arrow-right"></i></a></div>';cards.forEach(c=>c.classList.toggle('sel',c.dataset.k===k))}
+cards.forEach(c=>['pointerenter','focus'].forEach(ev=>c.addEventListener(ev,()=>show(c.dataset.k))));show('zansumi')})();
 
 /* Banner de miembros: se arma con las tarjetas de Equipo; al tocar uno lleva a Equipo y lo resalta */
 (function(){const cards=$$('#t-equipo .mc'),list=$('#hmList');if(!list||!cards.length)return;
@@ -1368,7 +1423,7 @@ var b=document.body,lights=document.createElement('div'),cv=document.createEleme
 lights.id='xm-lights';lights.setAttribute('aria-hidden','true');
 cv.id='xm-snow';cv.setAttribute('aria-hidden','true');
 btn.id='xm-toggle';btn.type='button';btn.textContent='\u2744';btn.setAttribute('aria-label','Activar o desactivar la decoraci\u00f3n navide\u00f1a');
-b.appendChild(lights);b.appendChild(cv);b.appendChild(btn);
+b.appendChild(lights);b.appendChild(cv);var tb0=document.getElementById('themeBtn');if(tb0&&tb0.parentNode){btn.className='theme-btn';tb0.parentNode.insertBefore(btn,tb0)}else b.appendChild(btn);
 var COL=['#ff4040','#ffc93d','#3ddc84','#4aa8ff','#ff7ad9'];
 function place(){
   var n=document.querySelector('#nav,header.nav,body>header,header'),top=0;
@@ -1415,7 +1470,7 @@ function start(){if(!raf&&!reduce&&!off&&!document.hidden){size();raf=requestAni
 function stop(){if(raf){cancelAnimationFrame(raf);raf=0}ctx.clearRect(0,0,W,H)}
 function apply(){
   lights.style.display=off?'none':'';var tr=document.getElementById('xm-tree');if(tr)tr.style.display=off?'none':'';cv.style.display=off?'none':'';
-  btn.setAttribute('aria-pressed',off?'false':'true');
+  btn.setAttribute('aria-pressed',off?'false':'true');document.documentElement.classList.toggle('xm-off',off);
   off?stop():start();
 }
 btn.addEventListener('click',function(){off=!off;try{localStorage.setItem(KEY,off?'1':'0')}catch(e){}apply()});
