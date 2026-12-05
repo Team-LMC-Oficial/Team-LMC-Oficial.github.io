@@ -774,7 +774,7 @@ section{padding:clamp(48px,7vw,80px) 0}
 <div id="intro" role="dialog" aria-label="Bienvenida a Team LMC"><div class="in-bg" id="inBg" aria-hidden="true"></div><div class="in-box"><img src="assets/avatars/teamlmc.png" alt="Logo de Team LMC"><h1 class="vh">Team LMC</h1><p class="in-tag">Creado por creadores para creadores de contenido</p><p class="in-chips"><span>Semi esports</span><span>Creación de contenido</span><span>Comunidad</span></p><button type="button" class="in-btn" id="inGo">Click para conocernos<i class="fa-solid fa-arrow-right"></i></button></div></div>
 <script>(function(){var h=document.documentElement,i=document.getElementById('intro'),seen=null;try{seen=sessionStorage.getItem('lmc-intro')}catch(e){}if(seen){i.remove()}else{h.classList.add('lock')}
 if(!seen)i.addEventListener('click',function(){try{sessionStorage.setItem('lmc-intro','1')}catch(e){}i.classList.add('go');h.classList.remove('lock');dispatchEvent(new Event('introclick'));setTimeout(function(){i.remove();dispatchEvent(new Event('introdone'))},800)})})()</script>
-<script>(function(){var el=document.getElementById('inBg');if(!el)return;var IDS=["jEBvrShQpSI", "nMFB6raGp88", "9hJJOw5A2Jc", "P48WBJ_NKto", "SjP2DJrgfmg", "daWVRtmsmTc", "kEF9swp9Dqw", "k6MtEjmN5zo", "pT9YYfUp8SQ", "_JusN39_3Ys", "FCIssvwC7Kk", "FQqg_FZPP4Q", "ehaIvwu6S5o", "5RAgk4ogXac", "dLiJ-WuzYCE", "_pyVtVpSe_I", "fnF8nFIpHXc", "IYc0dABhKEM"],N=7,used={},tiles=[];
+<script>(function(){var el=document.getElementById('inBg');if(!el)return;var IDS=["jEBvrShQpSI", "nMFB6raGp88", "9hJJOw5A2Jc", "P48WBJ_NKto", "SjP2DJrgfmg", "daWVRtmsmTc", "kEF9swp9Dqw", "k6MtEjmN5zo", "gy-RBsES9Aw", "RDp1EV1QDeQ", "LMukwfKnHo4", "MR9g-jdjFlo", "x5poaSgVxro", "rJLSwOzymhM", "Qmz0Szrih2w", "RV_5ZqF2KYo", "pT9YYfUp8SQ", "_JusN39_3Ys", "FCIssvwC7Kk", "FQqg_FZPP4Q", "ehaIvwu6S5o", "5RAgk4ogXac", "dLiJ-WuzYCE", "_pyVtVpSe_I", "fnF8nFIpHXc", "IYc0dABhKEM"],N=7,used={},tiles=[];
 function pick(){var t=0,id;do{id=IDS[Math.floor(Math.random()*IDS.length)]}while(used[id]&&++t<40);return id}
 function place(d){d.style.cssText='--x:'+(Math.random()*100-18)+'%;--y:'+(Math.random()*100-18)+'%;--s:'+(30+Math.random()*16)+'vmax;--r:'+(Math.random()*12-6)+'deg;--dl:'+(Math.random()*-12)+'s'}
 function paint(d){var id=pick();if(d._id)delete used[d._id];used[id]=1;d._id=id;var im=new Image();im.onload=function(){d.style.backgroundImage='url('+im.src+')';d.classList.add('on')};im.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg'}
@@ -1146,7 +1146,7 @@ const vsort=(arr,get)=>arr.map((x,i)=>[x,i]).sort((a,b)=>{const da=VDATE[get(a[0
 if(da&&db)return da<db?1:da>db?-1:a[1]-b[1];if(da)return-1;if(db)return 1;return a[1]-b[1]}).map(x=>x[0]);
 const vg=$('#vgrid');
 if(vg){
-const sg=$('#sgrid'),sids=vsort(['jEBvrShQpSI','nMFB6raGp88','9hJJOw5A2Jc','P48WBJ_NKto','SjP2DJrgfmg','daWVRtmsmTc','kEF9swp9Dqw','k6MtEjmN5zo'],x=>x);
+const sg=$('#sgrid'),sids=vsort(['jEBvrShQpSI','nMFB6raGp88','9hJJOw5A2Jc','P48WBJ_NKto','SjP2DJrgfmg','daWVRtmsmTc','kEF9swp9Dqw','k6MtEjmN5zo','gy-RBsES9Aw','RDp1EV1QDeQ','LMukwfKnHo4','MR9g-jdjFlo','x5poaSgVxro','rJLSwOzymhM','Qmz0Szrih2w','RV_5ZqF2KYo'],x=>x);
 sids.forEach(id=>{const d=document.createElement('div');d.className='vid short rv in';
 d.innerHTML='<iframe loading="lazy" title="Short de Team LMC" src="https://www.youtube-nocookie.com/embed/'+id+'" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>';sg.appendChild(d)});
 const ids=vsort(['pT9YYfUp8SQ','_JusN39_3Ys','FCIssvwC7Kk','FQqg_FZPP4Q','ehaIvwu6S5o','5RAgk4ogXac','dLiJ-WuzYCE','_pyVtVpSe_I','fnF8nFIpHXc','IYc0dABhKEM'],x=>x);
@@ -1162,7 +1162,7 @@ const vp=$('#vp');if(!vp)return;
 const list=[
 {id:'jEBvrShQpSI',short:1,t:'Short de un miembro de Team LMC'},
 {id:'nMFB6raGp88',short:1,t:'Short de un miembro de Team LMC'},
-{id:'9hJJOw5A2Jc',short:1,t:'Short de un miembro de Team LMC'},{id:'P48WBJ_NKto',short:1,t:'Short de un miembro de Team LMC'},{id:'SjP2DJrgfmg',short:1,t:'Short de un miembro de Team LMC'},{id:'daWVRtmsmTc',short:1,t:'Short de un miembro de Team LMC'},{id:'kEF9swp9Dqw',short:1,t:'Short de un miembro de Team LMC'},{id:'k6MtEjmN5zo',short:1,t:'Short de un miembro de Team LMC'},
+{id:'9hJJOw5A2Jc',short:1,t:'Short de un miembro de Team LMC'},{id:'P48WBJ_NKto',short:1,t:'Short de un miembro de Team LMC'},{id:'SjP2DJrgfmg',short:1,t:'Short de un miembro de Team LMC'},{id:'daWVRtmsmTc',short:1,t:'Short de un miembro de Team LMC'},{id:'kEF9swp9Dqw',short:1,t:'Short de un miembro de Team LMC'},{id:'k6MtEjmN5zo',short:1,t:'Short de un miembro de Team LMC'},{id:'gy-RBsES9Aw',short:1,t:'Short de un miembro de Team LMC'},{id:'RDp1EV1QDeQ',short:1,t:'Short de un miembro de Team LMC'},{id:'LMukwfKnHo4',short:1,t:'Short de un miembro de Team LMC'},{id:'MR9g-jdjFlo',short:1,t:'Short de un miembro de Team LMC'},{id:'x5poaSgVxro',short:1,t:'Short de un miembro de Team LMC'},{id:'rJLSwOzymhM',short:1,t:'Short de un miembro de Team LMC'},{id:'Qmz0Szrih2w',short:1,t:'Short de un miembro de Team LMC'},{id:'RV_5ZqF2KYo',short:1,t:'Short de un miembro de Team LMC'},
 {id:'pT9YYfUp8SQ'},{id:'_JusN39_3Ys'},{id:'FCIssvwC7Kk'},{id:'FQqg_FZPP4Q'},{id:'ehaIvwu6S5o'},
 {id:'5RAgk4ogXac'},{id:'dLiJ-WuzYCE'},{id:'_pyVtVpSe_I'},{id:'fnF8nFIpHXc'},{id:'IYc0dABhKEM'}];
 list.splice(0,list.length,...vsort(list,v=>v.id));
